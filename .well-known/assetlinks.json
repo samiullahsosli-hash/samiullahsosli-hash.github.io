@@ -1,1 +1,11 @@
 
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.samiullahsosli_hash.twa",
+    "sha256_cert_fingerprints": [
+      "4E:38:B1:B8:1D:44:E0:C9:19:AF:DF:2C:98:09:0F:D1:46:88:40:0E:E6:46:4E:53:85:82:C5:0C:38:1E:20:08"
+    ]
+  }
+}]
